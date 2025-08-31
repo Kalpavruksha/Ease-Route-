@@ -1,0 +1,33 @@
+{
+  "name": "traffic-prediction-system",
+  "version": "1.0.0",
+  "description": "AI-powered traffic prediction system with event awareness, crowd-sourced alerts, and accident risk prediction",
+  "main": "setup.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "traffic",
+    "prediction",
+    "ai",
+    "events",
+    "alerts",
+    "accidents",
+    "mongodb",
+    "express",
+    "react",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+} 
